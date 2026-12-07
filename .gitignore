@@ -1,0 +1,15 @@
+# Java compiled output
+backend/out/
+
+# Runtime data (generated when the server runs)
+backend/logs/
+
+# Frontend packages and build output
+frontend/node_modules/
+frontend/dist/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

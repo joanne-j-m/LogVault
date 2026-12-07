@@ -1,0 +1,22 @@
+.log-filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: flex-end; }
+.log-filters .field input[type="search"] { width: 240px; }
+.log-filters .spacer { flex: 1; }
+
+/* scrolls inside the card; the header row stays visible */
+.log-scroll { max-height: 62vh; overflow: auto; }
+.log-table th { position: sticky; top: 0; z-index: 1; }
+.log-table td.log-time { white-space: nowrap; width: 170px; }
+.log-table td.log-device { white-space: nowrap; font-weight: 550; }
+.log-table td.log-msg { color: var(--text-2); }
+
+.log-summary { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; flex-wrap: wrap; }
+.paused-tag {
+  display: inline-flex; align-items: center; gap: 7px; font-size: 12.5px;
+  color: var(--warn); background: var(--warn-bg); padding: 3px 10px; border-radius: 4px; font-weight: 600;
+}
+
+@media (max-width: 700px) {
+  .log-filters .field input[type="search"] { width: 100%; }
+  .log-filters .field { flex: 1 1 140px; }
+  .log-table td.log-time { width: auto; }
+}
